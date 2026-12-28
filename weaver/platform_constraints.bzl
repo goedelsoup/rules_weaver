@@ -73,7 +73,7 @@ REMOTE_EXECUTION_REQUIREMENTS = {
     "requires-network": "0",     # No network access required
     "cpu-cores": "4",            # Request 4 CPU cores for parallel processing
     "memory": "8g",              # Request 8GB memory for large schemas
-    "timeout": "300s",           # 5 minute timeout
+    "timeout": "300",            # 5 minute timeout, in seconds
     "cache-remote": "1",         # Enable remote caching
     "cache-local": "1",          # Enable local caching
     "supports-multiplex-sandboxing": "1",  # Support multiplex sandboxing
@@ -87,7 +87,7 @@ PLATFORM_EXECUTION_REQUIREMENTS = {
         "requires-network": "0",
         "cpu-cores": "4",
         "memory": "8g",
-        "timeout": "300s",
+        "timeout": "300",
         "cache-remote": "1",
         "cache-local": "1",
         "supports-multiplex-sandboxing": "1",
@@ -99,7 +99,7 @@ PLATFORM_EXECUTION_REQUIREMENTS = {
         "requires-network": "0",
         "cpu-cores": "4",
         "memory": "8g",
-        "timeout": "300s",
+        "timeout": "300",
         "cache-remote": "1",
         "cache-local": "1",
         "supports-multiplex-sandboxing": "1",
@@ -111,7 +111,7 @@ PLATFORM_EXECUTION_REQUIREMENTS = {
         "requires-network": "0",
         "cpu-cores": "4",
         "memory": "8g",
-        "timeout": "300s",
+        "timeout": "300",
         "cache-remote": "1",
         "cache-local": "1",
         "supports-multiplex-sandboxing": "1",
@@ -123,7 +123,7 @@ PLATFORM_EXECUTION_REQUIREMENTS = {
         "requires-network": "0",
         "cpu-cores": "4",
         "memory": "8g",
-        "timeout": "300s",
+        "timeout": "300",
         "cache-remote": "1",
         "cache-local": "1",
         "supports-multiplex-sandboxing": "1",
@@ -135,7 +135,7 @@ PLATFORM_EXECUTION_REQUIREMENTS = {
         "requires-network": "0",
         "cpu-cores": "4",
         "memory": "8g",
-        "timeout": "300s",
+        "timeout": "300",
         "cache-remote": "1",
         "cache-local": "1",
         "supports-multiplex-sandboxing": "1",
@@ -148,7 +148,7 @@ PLATFORM_EXECUTION_REQUIREMENTS = {
         "requires-network": "0",
         "cpu-cores": "4",
         "memory": "8g",
-        "timeout": "300s",
+        "timeout": "300",
         "cache-remote": "1",
         "cache-local": "1",
         "supports-multiplex-sandboxing": "1",
